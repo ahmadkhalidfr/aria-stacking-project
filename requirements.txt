@@ -1,0 +1,4 @@
+projectaria-client-sdk
+projectaria-tools[all]
+opencv-python
+numpy

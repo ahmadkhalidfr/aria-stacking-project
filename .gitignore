@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+projectaria_gen2_python_env/
+
+# Large data: recordings and videos (share them separately)
+recordings/
+videos/
+*.vrs
+*.avi
+*.mp4
+*_export/
+*_export.zip
+*_vio.json
+
+# Per-machine state
+item_order.json
+
+# Secrets / device credentials - never commit
+.aria/
+*.pem
+*.key
+*cert*/
