@@ -133,7 +133,7 @@ The hand skeleton and gaze need the glasses' camera calibration. The program rea
 - Check the connection:
   ```bash
   ip -br link | grep aria          # expect: aria2_usb2  UP
-  aria_gen2 device list            # expect: your serial number, e.g. 1M0YDD6H8G0241
+  aria_gen2 device list            # expect: your serial number, e.g. <your-serial>
   ```
 - The glasses get an address like `10.x.x.x` over USB. It can change after replugging. If a command can't find the glasses, add `--device-ip 10.x.x.x`.
 

@@ -7,7 +7,7 @@ The glasses watch you stack three rectangular items inside a working area marked
 - Wrong placements, items outside the box area, and a hand about to drop a bigger item onto a smaller one all trigger an error.
 - The hand skeleton the glasses track is drawn on the video.
 
-**Setup:** Jetson Orin NX (`orinnx`, user `yz`), glasses serial `1M0YDD6H8G0241`.
+**Setup:** Jetson Orin NX (`orinnx`, user `yz`), glasses serial `<your-serial>`.
 **Current test items:** silver BMVC notebook (large), black power bank (medium), teal small box (small).
 
 ---
@@ -141,7 +141,7 @@ The **hand skeleton** (21 points) is drawn in purple/cyan. It uses the camera ca
 | `--replay <file.vrs or .avi>` | Run on a recording instead of live (no glasses needed) |
 | `--interface wifi_sta` | Stream over Wi-Fi instead of USB |
 | `--calib-vrs <file.vrs>` | Choose which recording to read the calibration from |
-| `--serial 1M0YDD6H8G0241` | Choose the glasses if more than one is connected |
+| `--serial <your-serial>` | Choose the glasses if more than one is connected |
 | `--no-window` | No video window (e.g. over SSH) |
 
 ### Keys (click the video window first)
