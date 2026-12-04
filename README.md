@@ -13,6 +13,13 @@ Everything runs live on an **NVIDIA Jetson Orin NX** connected to the glasses by
 
 ---
 
+## Demo
+
+
+https://github.com/user-attachments/assets/6008a8ff-b89b-4a00-aad8-d1f0e4df38fc
+
+
+
 ## Contents
 
 1. [How it works](#1-how-it-works)
