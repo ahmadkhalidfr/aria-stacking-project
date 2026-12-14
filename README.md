@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/6008a8ff-b89b-4a00-aad8-d1f0e4df38fc
 
 Workshop poster (Embodied AI & Robotics Workshop 2026)
 
-[aria-stacking-poster.pdf](https://github.com/user-attachments/files/35892339/aria-stacking-poster.pdf)
+<img width="3722" height="5263" alt="aria-stacking-poster" src="https://github.com/user-attachments/assets/5406261d-f9ae-4b17-aa9e-c9727b34071f" />
 
 
 
